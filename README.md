@@ -8,6 +8,21 @@ Master's student at **Politecnico di Milano** (BSc in Artificial Intelligence, U
 based in Lecco, Italy. I build and measure **local AI systems**: a home cluster running
 large models on small, GPU-less hardware, with every claim backed by a benchmark I can rerun.
 
+## Merged upstream
+
+Small, tested patches to projects I run, reviewed and merged by their maintainers:
+
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — three merged fixes for CPU-inference correctness: Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)), Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)), and DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)).
+- **[prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter)** — [#390](https://github.com/prometheus/graphite_exporter/pull/390): drop invalid tag names instead of panicking at scrape time.
+
+Integrated or approved, not yet merged:
+
+- **[redhat-et/ripwire](https://github.com/redhat-et/ripwire)** — my contribution ([#1078](https://github.com/redhat-et/ripwire/pull/1078)) was integrated by the maintainer, with authorship retained, into the combined train PR [#1084](https://github.com/redhat-et/ripwire/pull/1084); not yet merged.
+- **[opencontainers/selinux](https://github.com/opencontainers/selinux)** — [#276](https://github.com/opencontainers/selinux/pull/276): avoid mutating the input in `findUserInContext` — approved in review, awaiting merge.
+- **[mozilla/rhino](https://github.com/mozilla/rhino)** — [#2706](https://github.com/mozilla/rhino/pull/2706): throw a `TypeError` when the `Reflect.construct` arguments list is not an object — approved in review, awaiting merge.
+
+Current focus: the Red Hat ecosystem (Ansible, Podman and OpenShift-adjacent tooling) alongside local AI systems and CPU inference. Flagship project: [Qwen4-35B-A3B-abliterated-CPU32GB-GGUF](https://github.com/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF), a mixed-precision GGUF build for CPU-only inference within 32 GB of RAM.
+
 ## What I'm working on
 
 - **CPU-only LLM inference** — mixed-precision GGUF quantization, kernel-level tuning and
@@ -48,3 +63,4 @@ Recent pull requests to projects in my stack, each with reproduction, minimal di
 ---
 
 *Measured, not hyped: if a number is on this page, there is a script that reproduces it.*
+
