@@ -14,6 +14,7 @@ Small, tested patches to projects I run, reviewed and merged by their maintainer
 
 - **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — three merged fixes for CPU-inference correctness: Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)), Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)), and DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)).
 - **[prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter)** — [#390](https://github.com/prometheus/graphite_exporter/pull/390): drop invalid tag names instead of panicking at scrape time.
+- **[mozilla/sccache](https://github.com/mozilla/sccache)** — [#3157](https://github.com/mozilla/sccache/pull/3157): hash MSVC `/showIncludes` output into the cache key, so header changes correctly invalidate cached compilations.
 
 Integrated or approved, not yet merged:
 
