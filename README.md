@@ -15,12 +15,18 @@ Small, tested patches to projects I run, reviewed and merged by their maintainer
 - **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — three merged fixes for CPU-inference correctness: Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)), Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)), and DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)).
 - **[prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter)** — [#390](https://github.com/prometheus/graphite_exporter/pull/390): drop invalid tag names instead of panicking at scrape time.
 - **[mozilla/sccache](https://github.com/mozilla/sccache)** — [#3157](https://github.com/mozilla/sccache/pull/3157): hash MSVC `/showIncludes` output into the cache key, so header changes correctly invalidate cached compilations.
+- **[containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections)** — [#1089](https://github.com/containers/ansible-podman-collections/pull/1089): honour `quadlet_filename` in `podman_containers`, including integration-test coverage for the quadlet scenarios.
+- **[mozilla/rhino](https://github.com/mozilla/rhino)** — [#2706](https://github.com/mozilla/rhino/pull/2706): throw a `TypeError` when the `Reflect.construct` arguments list is not an object.
 
-Integrated or approved, not yet merged:
+Landed via a maintainer integration train (authorship retained, not a direct merge of my PR):
 
-- **[redhat-et/ripwire](https://github.com/redhat-et/ripwire)** — my contribution ([#1078](https://github.com/redhat-et/ripwire/pull/1078)) was integrated by the maintainer, with authorship retained, into the combined train PR [#1084](https://github.com/redhat-et/ripwire/pull/1084); not yet merged.
-- **[opencontainers/selinux](https://github.com/opencontainers/selinux)** — [#276](https://github.com/opencontainers/selinux/pull/276): avoid mutating the input in `findUserInContext` — approved in review, awaiting merge.
-- **[mozilla/rhino](https://github.com/mozilla/rhino)** — [#2706](https://github.com/mozilla/rhino/pull/2706): throw a `TypeError` when the `Reflect.construct` arguments list is not an object — approved in review, awaiting merge.
+- **[redhat-et/ripwire](https://github.com/redhat-et/ripwire)** — [#1078](https://github.com/redhat-et/ripwire/pull/1078) (count Go grouped parameters correctly) landed in main as part of the maintainer's combined train [#1084](https://github.com/redhat-et/ripwire/pull/1084).
+
+Approved in review, awaiting merge:
+
+- **[opencontainers/selinux](https://github.com/opencontainers/selinux)** — [#276](https://github.com/opencontainers/selinux/pull/276): avoid mutating the input in `findUserInContext`.
+- **[podman-container-tools/buildah](https://github.com/podman-container-tools/buildah)** — [#7292](https://github.com/podman-container-tools/buildah/pull/7292): add `login` and `logout` to bash completion.
+- **[jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)** — [#18977](https://github.com/jellyfin/jellyfin/pull/18977): fix startup failure when a plugin manifest is read-only.
 
 Current focus: the Red Hat ecosystem (Ansible, Podman and OpenShift-adjacent tooling) alongside local AI systems and CPU inference. Flagship project: [Qwen4-35B-A3B-abliterated-CPU32GB-GGUF](https://github.com/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF), a mixed-precision GGUF build for CPU-only inference within 32 GB of RAM.
 
