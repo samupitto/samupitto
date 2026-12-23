@@ -10,12 +10,13 @@ large models on small, GPU-less hardware, with every claim backed by a benchmark
 
 ## Merged upstream
 
-Small, tested patches to projects I run, reviewed and merged by their maintainers:
+Small, tested patches to projects I run, reviewed and merged by their maintainers (9 direct merges so far):
 
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — three merged fixes for CPU-inference correctness: Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)), Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)), and DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)).
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — four merged fixes: Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)), Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)), DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)), and WebUI kept thoughts sent as `reasoning_content` ([#3256](https://github.com/ikawrakow/ik_llama.cpp/pull/3256)).
 - **[prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter)** — [#390](https://github.com/prometheus/graphite_exporter/pull/390): drop invalid tag names instead of panicking at scrape time.
 - **[mozilla/sccache](https://github.com/mozilla/sccache)** — [#3157](https://github.com/mozilla/sccache/pull/3157): hash MSVC `/showIncludes` output into the cache key, so header changes correctly invalidate cached compilations.
 - **[containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections)** — [#1089](https://github.com/containers/ansible-podman-collections/pull/1089): honour `quadlet_filename` in `podman_containers`, including integration-test coverage for the quadlet scenarios.
+- **[trustyai-explainability/llama-stack-provider-trustyai-garak](https://github.com/trustyai-explainability/llama-stack-provider-trustyai-garak)** — [#238](https://github.com/trustyai-explainability/llama-stack-provider-trustyai-garak/pull/238): run garak through the adapter interpreter with safe-path flag, so a working-directory module cannot shadow the real package.
 - **[mozilla/rhino](https://github.com/mozilla/rhino)** — [#2706](https://github.com/mozilla/rhino/pull/2706): throw a `TypeError` when the `Reflect.construct` arguments list is not an object.
 
 Landed via a maintainer integration train (authorship retained, not a direct merge of my PR):
@@ -24,9 +25,8 @@ Landed via a maintainer integration train (authorship retained, not a direct mer
 
 Approved in review, awaiting merge:
 
-- **[opencontainers/selinux](https://github.com/opencontainers/selinux)** — [#276](https://github.com/opencontainers/selinux/pull/276): avoid mutating the input in `findUserInContext`.
 - **[podman-container-tools/buildah](https://github.com/podman-container-tools/buildah)** — [#7292](https://github.com/podman-container-tools/buildah/pull/7292): add `login` and `logout` to bash completion.
-- **[jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)** — [#18977](https://github.com/jellyfin/jellyfin/pull/18977): fix startup failure when a plugin manifest is read-only.
+- **[podman-desktop/podman-desktop](https://github.com/podman-desktop/podman-desktop)** — [#20648](https://github.com/podman-desktop/podman-desktop/pull/20648): engine-aware container filtering.
 
 Current focus: the Red Hat ecosystem (Ansible, Podman and OpenShift-adjacent tooling) alongside local AI systems and CPU inference. Flagship project: [Qwen4-35B-A3B-abliterated-CPU32GB-GGUF](https://github.com/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF), a mixed-precision GGUF build for CPU-only inference within 32 GB of RAM.
 
