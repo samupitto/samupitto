@@ -6,8 +6,10 @@
 
 **High-performance computing · local AI systems · CPU inference — measured, not hyped.**
 
-Master's student in High Performance Computing at **Politecnico di Milano**
-(BSc in Artificial Intelligence, University of Pavia), based in Lecco, Italy.
+BSc in Artificial Intelligence, **110/110 cum laude** (University of Pavia).
+Master's student in High Performance Computing at **Politecnico di Milano**,
+specialising in compute-cluster management and multi-agent workflows, based
+in Lecco, Italy.
 I work as a consultant on AI-assisted software delivery, and I build a home
 AI cluster that runs large models and agent workloads on small, GPU-less
 hardware. Every number I publish comes with the workload, the hardware and a
@@ -118,6 +120,7 @@ and I review and test what ships under my name.
 
 ## Elsewhere
 
+- LinkedIn: [Samuele Pittore](https://www.linkedin.com/in/samuelepittore)
 - Hugging Face: [samupitto](https://huggingface.co/samupitto)
 - GitHub: [@samupitto](https://github.com/samupitto)
 
