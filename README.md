@@ -18,16 +18,22 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**18 direct merges** so far, plus one landed via a maintainer integration train.
+**22 direct merges** so far, plus one landed via a maintainer integration train.
 
-- **[google/vrooom](https://github.com/google/vrooom)** — five merged PRs in
+- **[google/vrooom](https://github.com/google/vrooom)** — nine merged PRs in
   Google's CPU-only Vulkan 1.4 driver (Rust): SIMD opaque masked writes
   ([#31](https://github.com/google/vrooom/pull/31)), ASTC constant-divisor
   divmod ([#35](https://github.com/google/vrooom/pull/35)),
   VK_EXT/KHR_robustness2 ([#33](https://github.com/google/vrooom/pull/33),
   CTS-verified by the maintainer), MSAA depth/stencil SIMD resolve
   ([#38](https://github.com/google/vrooom/pull/38)), and B10G11R11 finite
-  saturation ([#40](https://github.com/google/vrooom/pull/40)).
+  saturation ([#40](https://github.com/google/vrooom/pull/40)),
+  mirrored-repeat/mirror-clamp wrap vectorization
+  ([#43](https://github.com/google/vrooom/pull/43)), full-mask noop
+  alpha-over SIMD checks ([#44](https://github.com/google/vrooom/pull/44)),
+  dynamic descriptor offsets
+  ([#49](https://github.com/google/vrooom/pull/49)), and pipeline-cache
+  key completeness ([#50](https://github.com/google/vrooom/pull/50)).
 - **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — seven merged fixes:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
@@ -110,8 +116,8 @@ and I review and test what ships under my name.
 | [SketchPatch.AI](https://github.com/samupitto/SketchPatch.AI) | Chrome extension + local receiver: annotate a running localhost page, get a live preview in seconds, apply as a git patch with undo. Opt-in multiplayer guest sessions. |
 | [Qwen4-35B-A3B-abliterated-CPU32GB-GGUF](https://github.com/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF) | Mixed-precision GGUF of a 35B MoE model for CPU-only inference on 32 GB RAM: ik_llama patch, run scripts, measured results. Weights on [Hugging Face](https://huggingface.co/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF). |
 | [trending-ai-tools-benchmark](https://github.com/samupitto/trending-ai-tools-benchmark) | Honest benchmarks of trending AI tools, skills and harnesses: install-from-zero timing, identical tasks, claim vs. measured verdicts. |
-| [once-bitten](https://github.com/samupitto/once-bitten) | Correct your agent once: corrections compiled into deterministic 0-token checks that block the same mistake from shipping again. |
-| [batchgate](https://github.com/samupitto/batchgate) | Start cheap, escalate only when a real check fails: batch gated tasks, measured -49..-63% tokens on Claude Code, agy and Codex. |
+| [once-bitten](https://github.com/samupitto/once-bitten) | Correct your agent once: corrections compiled into deterministic 0-token checks that block the same mistake from shipping again. Benchmark: 10/10 real corrections converted to valid checks (block the bad fixture, pass the fixed one). |
+| [batchgate](https://github.com/samupitto/batchgate) | Start cheap, escalate only when a real check fails — quality first, no escalation cap. Batch gated tasks (measured -49..-63% tokens on Claude Code, agy and Codex), local aggregate gate-recalc, and replicated long-task stack at -81.3% cost / -75.3% makespan pooled (n=16, quality 16/16). |
 | [anti-slop-prompt-transformer](https://github.com/samupitto/anti-slop-prompt-transformer) | Domain-aware anti-slop prompt compiler: scoped terminology, negative constraints, verification gate. |
 
 ## Skills
