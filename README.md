@@ -18,17 +18,24 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**12 direct merges** so far, plus one landed via a maintainer integration train.
+**18 direct merges** so far, plus one landed via a maintainer integration train.
 
-- **[google/vrooom](https://github.com/google/vrooom)** — [#31](https://github.com/google/vrooom/pull/31):
-  SIMD kernel for opaque writes with a partial colour write mask in Google's
-  CPU-only Vulkan 1.4 driver (Rust).
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — five merged fixes:
+- **[google/vrooom](https://github.com/google/vrooom)** — five merged PRs in
+  Google's CPU-only Vulkan 1.4 driver (Rust): SIMD opaque masked writes
+  ([#31](https://github.com/google/vrooom/pull/31)), ASTC constant-divisor
+  divmod ([#35](https://github.com/google/vrooom/pull/35)),
+  VK_EXT/KHR_robustness2 ([#33](https://github.com/google/vrooom/pull/33),
+  CTS-verified by the maintainer), MSAA depth/stencil SIMD resolve
+  ([#38](https://github.com/google/vrooom/pull/38)), and B10G11R11 finite
+  saturation ([#40](https://github.com/google/vrooom/pull/40)).
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — seven merged fixes:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
   DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)),
   WebUI kept thoughts sent as `reasoning_content` ([#3256](https://github.com/ikawrakow/ik_llama.cpp/pull/3256)),
-  and Llama 4 chunked-attention marker not used as a flash-attention window ([#3312](https://github.com/ikawrakow/ik_llama.cpp/pull/3312)).
+  Llama 4 chunked-attention marker not used as a flash-attention window ([#3312](https://github.com/ikawrakow/ik_llama.cpp/pull/3312)),
+  Jinja float formatting with all digits ([#3321](https://github.com/ikawrakow/ik_llama.cpp/pull/3321)),
+  and phi-4/Yandex chat templates ([#3328](https://github.com/ikawrakow/ik_llama.cpp/pull/3328)).
 - **[infinispan/infinispan](https://github.com/infinispan/infinispan)** — [#18866](https://github.com/infinispan/infinispan/pull/18866):
   `vectorDim`, `vectorNorm` and `vectorDot` functions for the Ickle query language,
   with fuzz testing.
@@ -75,10 +82,8 @@ and I review and test what ships under my name.
 - **Small, reviewable diffs.** One problem per PR, minimal scope, no drive-by
   reformatting. If a maintainer asks for changes, I resolve them — rebase,
   tests, docs, changelog — rather than opening a replacement PR.
-- **Pacing and respect for maintainers.** Releases are spaced on a logarithmic
-  cadence that slows down as open PRs accumulate and resets on merge. If a
-  maintainer signals the volume or style is unwelcome, I stop. Credibility
-  over count.
+- **Pacing and respect for maintainers.** Paced per repo, with a hard stop
+  on any maintainer volume or style signal. Credibility over count.
 - **Honest disclosure.** Where a project asks, I disclose AI assistance —
   prepared with my personal AI Cluster, reviewed and tested by me. Where a
   project requires human-written text, I write it myself. I never fake
@@ -105,8 +110,9 @@ and I review and test what ships under my name.
 | [SketchPatch.AI](https://github.com/samupitto/SketchPatch.AI) | Chrome extension + local receiver: annotate a running localhost page, get a live preview in seconds, apply as a git patch with undo. Opt-in multiplayer guest sessions. |
 | [Qwen4-35B-A3B-abliterated-CPU32GB-GGUF](https://github.com/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF) | Mixed-precision GGUF of a 35B MoE model for CPU-only inference on 32 GB RAM: ik_llama patch, run scripts, measured results. Weights on [Hugging Face](https://huggingface.co/samupitto/Qwen4-35B-A3B-abliterated-CPU32GB-GGUF). |
 | [trending-ai-tools-benchmark](https://github.com/samupitto/trending-ai-tools-benchmark) | Honest benchmarks of trending AI tools, skills and harnesses: install-from-zero timing, identical tasks, claim vs. measured verdicts. |
-| [Clinical-Trial-Search-Engine](https://github.com/samupitto/Clinical-Trial-Search-Engine) | Information-retrieval pipeline for clinical-trial search, evaluated on the TREC 2021 Clinical Trials track. |
-| [HotelsSentiments](https://github.com/samupitto/HotelsSentiments) | Multi-task neural network (BiLSTM + tabular branches) jointly predicting hotel-review sentiment and score, stratified 5-fold CV. |
+| [once-bitten](https://github.com/samupitto/once-bitten) | Correct your agent once: corrections compiled into deterministic 0-token checks that block the same mistake from shipping again. |
+| [batchgate](https://github.com/samupitto/batchgate) | Start cheap, escalate only when a real check fails: batch gated tasks, measured -49..-63% tokens on Claude Code, agy and Codex. |
+| [anti-slop-prompt-transformer](https://github.com/samupitto/anti-slop-prompt-transformer) | Domain-aware anti-slop prompt compiler: scoped terminology, negative constraints, verification gate. |
 
 ## Skills
 
