@@ -21,7 +21,7 @@ Tested patches to projects I run, reviewed and merged by their maintainers —
 **35 direct merges** so far, plus one landed via a maintainer integration train.
 
 - **[google/vrooom](https://github.com/google/vrooom)** — **19 merged PRs** in
-  Google's CPU-only Vulkan 1.4 driver (Rust), spanning SIMD raster/texture
+  the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust), spanning SIMD raster/texture
   paths, robustness2, dynamic state and descriptor handling, pipeline-cache
   correctness, primitive-restart statistics, `VK_KHR_shader_untyped_pointers`
   ([#59](https://github.com/google/vrooom/pull/59)), width-aware carry/borrow
