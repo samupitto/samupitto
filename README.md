@@ -18,10 +18,24 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**35 direct merges** so far, plus one landed via a maintainer integration train.
+**35 direct merges across 9 upstream repositories** so far, plus one landed
+via a maintainer integration train.
+
+| Repository | Merged PRs |
+|---|---:|
+| [google/vrooom](https://github.com/google/vrooom) | 19 |
+| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 9 |
+| [infinispan/infinispan](https://github.com/infinispan/infinispan) | 1 |
+| [containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections) | 1 |
+| [mozilla/sccache](https://github.com/mozilla/sccache) | 1 |
+| [mozilla/rhino](https://github.com/mozilla/rhino) | 1 |
+| [prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter) | 1 |
+| [trustyai-explainability/llama-stack-provider-trustyai-garak](https://github.com/trustyai-explainability/llama-stack-provider-trustyai-garak) | 1 |
+| [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit) | 1 |
+| **Total** | **35** |
 
 - **[google/vrooom](https://github.com/google/vrooom)** — **19 merged PRs** in
-  the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust), spanning SIMD raster/texture
+  the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust; not an officially supported Google product), spanning SIMD raster/texture
   paths, robustness2, dynamic state and descriptor handling, pipeline-cache
   correctness, primitive-restart statistics, `VK_KHR_shader_untyped_pointers`
   ([#59](https://github.com/google/vrooom/pull/59)), width-aware carry/borrow
