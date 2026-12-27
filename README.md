@@ -18,30 +18,28 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**22 direct merges** so far, plus one landed via a maintainer integration train.
+**35 direct merges** so far, plus one landed via a maintainer integration train.
 
-- **[google/vrooom](https://github.com/google/vrooom)** — nine merged PRs in
-  Google's CPU-only Vulkan 1.4 driver (Rust): SIMD opaque masked writes
-  ([#31](https://github.com/google/vrooom/pull/31)), ASTC constant-divisor
-  divmod ([#35](https://github.com/google/vrooom/pull/35)),
-  VK_EXT/KHR_robustness2 ([#33](https://github.com/google/vrooom/pull/33),
-  CTS-verified by the maintainer), MSAA depth/stencil SIMD resolve
-  ([#38](https://github.com/google/vrooom/pull/38)), and B10G11R11 finite
-  saturation ([#40](https://github.com/google/vrooom/pull/40)),
-  mirrored-repeat/mirror-clamp wrap vectorization
-  ([#43](https://github.com/google/vrooom/pull/43)), full-mask noop
-  alpha-over SIMD checks ([#44](https://github.com/google/vrooom/pull/44)),
-  dynamic descriptor offsets
-  ([#49](https://github.com/google/vrooom/pull/49)), and pipeline-cache
-  key completeness ([#50](https://github.com/google/vrooom/pull/50)).
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — seven merged fixes:
+- **[google/vrooom](https://github.com/google/vrooom)** — **19 merged PRs** in
+  Google's CPU-only Vulkan 1.4 driver (Rust), spanning SIMD raster/texture
+  paths, robustness2, dynamic state and descriptor handling, pipeline-cache
+  correctness, primitive-restart statistics, `VK_KHR_shader_untyped_pointers`
+  ([#59](https://github.com/google/vrooom/pull/59)), width-aware carry/borrow
+  ([#65](https://github.com/google/vrooom/pull/65)), format-feature coherence
+  ([#73](https://github.com/google/vrooom/pull/73)), helper-write classification
+  through loaded pointers ([#81](https://github.com/google/vrooom/pull/81)),
+  and dynamic `colorWriteMask`
+  ([#82](https://github.com/google/vrooom/pull/82)).
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — nine merged fixes:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
   DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)),
   WebUI kept thoughts sent as `reasoning_content` ([#3256](https://github.com/ikawrakow/ik_llama.cpp/pull/3256)),
   Llama 4 chunked-attention marker not used as a flash-attention window ([#3312](https://github.com/ikawrakow/ik_llama.cpp/pull/3312)),
   Jinja float formatting with all digits ([#3321](https://github.com/ikawrakow/ik_llama.cpp/pull/3321)),
-  and phi-4/Yandex chat templates ([#3328](https://github.com/ikawrakow/ik_llama.cpp/pull/3328)).
+  phi-4/Yandex chat templates ([#3328](https://github.com/ikawrakow/ik_llama.cpp/pull/3328)),
+  and prompt-logging verbosity controls ([#3337](https://github.com/ikawrakow/ik_llama.cpp/pull/3337),
+  [#3339](https://github.com/ikawrakow/ik_llama.cpp/pull/3339)).
 - **[infinispan/infinispan](https://github.com/infinispan/infinispan)** — [#18866](https://github.com/infinispan/infinispan/pull/18866):
   `vectorDim`, `vectorNorm` and `vectorDot` functions for the Ickle query language,
   with fuzz testing.
@@ -58,6 +56,9 @@ Tested patches to projects I run, reviewed and merged by their maintainers —
   run garak through the adapter's interpreter with a safe-path flag, so a
   working-directory module cannot shadow the real package.
 
+- **[SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit)** — [#1304](https://github.com/SVG-Edit/svgedit/pull/1304):
+  preserve form and inline HTML elements in `foreignObject` when opening a drawing.
+
 Landed via a maintainer integration train (authorship retained, not a direct
 merge of my PR):
 
@@ -67,7 +68,7 @@ merge of my PR):
 
 ## How I contribute
 
-I run my contributions through a personal AI Cluster — heterogeneous home
+I run my contributions through **SwarmAttack**, my personal AI/computer cluster run locally — heterogeneous home
 nodes orchestrated over Tailscale/SSH, with model lanes for scouting, patching
 and verification. The cluster does the legwork; the standards below are mine,
 and I review and test what ships under my name.
@@ -90,8 +91,8 @@ and I review and test what ships under my name.
   tests, docs, changelog — rather than opening a replacement PR.
 - **Pacing and respect for maintainers.** Paced per repo, with a hard stop
   on any maintainer volume or style signal. Credibility over count.
-- **Honest disclosure.** Where a project asks, I disclose AI assistance —
-  prepared with my personal AI Cluster, reviewed and tested by me. Where a
+- **Honest disclosure.** Where a project asks, I disclose AI assistance:
+  “Implementation may be generated by SwarmAttack, personal AI/computer cluster run locally. I defined tests, reviewed and I take responsibility for this PR. @samupitto” Where a
   project requires human-written text, I write it myself. I never fake
   authorship.
 
@@ -135,6 +136,8 @@ and I review and test what ships under my name.
 - LinkedIn: [Samuele Pittore](https://www.linkedin.com/in/samuelepittore)
 - Hugging Face: [samupitto](https://huggingface.co/samupitto)
 - GitHub: [@samupitto](https://github.com/samupitto)
+- X: [@samupitto](https://x.com/samupitto)
+- Sponsor: [github.com/sponsors/samupitto](https://github.com/sponsors/samupitto)
 
 ---
 
