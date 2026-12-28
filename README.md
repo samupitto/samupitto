@@ -18,13 +18,14 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**46 direct merges across 10 upstream repositories** so far, plus one landed
+**55 direct merges across 11 upstream repositories** so far, plus one landed
 via a maintainer integration train.
 
 | Repository | Merged PRs |
 |---|---:|
-| [google/vrooom](https://github.com/google/vrooom) | 26 |
-| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 12 |
+| [google/vrooom](https://github.com/google/vrooom) | 30 |
+| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 13 |
+| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 3 |
 | [infinispan/infinispan](https://github.com/infinispan/infinispan) | 1 |
 | [containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections) | 1 |
 | [mozilla/sccache](https://github.com/mozilla/sccache) | 1 |
@@ -32,10 +33,10 @@ via a maintainer integration train.
 | [prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter) | 1 |
 | [trustyai-explainability/llama-stack-provider-trustyai-garak](https://github.com/trustyai-explainability/llama-stack-provider-trustyai-garak) | 1 |
 | [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit) | 1 |
-| [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 1 |
-| **Total** | **46** |
+| [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 2 |
+| **Total** | **55** |
 
-- **[google/vrooom](https://github.com/google/vrooom)** — **26 merged PRs** in
+- **[google/vrooom](https://github.com/google/vrooom)** — **30 merged PRs** in
   the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust; not an officially supported Google product), spanning SIMD raster/texture
   paths, robustness2, dynamic state and descriptor handling, pipeline-cache
   correctness, primitive-restart statistics, `VK_KHR_shader_untyped_pointers`
@@ -55,8 +56,12 @@ via a maintainer integration train.
   suppressing helper-invocation writes through GLSL `Modf`/`Frexp` pointers
   ([#90](https://github.com/google/vrooom/pull/90)), and dynamic
   `sampleMask`/`alphaToCoverageEnable`/`alphaToOneEnable`
-  ([#93](https://github.com/google/vrooom/pull/93)).
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — twelve merged fixes and features:
+  ([#93](https://github.com/google/vrooom/pull/93)), `VK_EXT_multi_draw`
+  ([#87](https://github.com/google/vrooom/pull/87)), a contributor change map
+  and feature-wiring checklist ([#88](https://github.com/google/vrooom/pull/88)),
+  `VK_KHR_shader_clock` ([#89](https://github.com/google/vrooom/pull/89)), and
+  `VK_EXT_color_write_enable` ([#92](https://github.com/google/vrooom/pull/92)).
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — thirteen merged fixes and features:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
   DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)),
@@ -69,7 +74,9 @@ via a maintainer integration train.
   speculative suffix tree ([#3362](https://github.com/ikawrakow/ik_llama.cpp/pull/3362)),
   grammar-parse failure returning `nullptr` instead of unconstrained sampling
   ([#3365](https://github.com/ikawrakow/ik_llama.cpp/pull/3365)), and a
-  `/metrics.json` endpoint ([#3367](https://github.com/ikawrakow/ik_llama.cpp/pull/3367)).
+  `/metrics.json` endpoint ([#3367](https://github.com/ikawrakow/ik_llama.cpp/pull/3367)),
+  and JSON-schema integer bounds in grammar conversion
+  ([#3364](https://github.com/ikawrakow/ik_llama.cpp/pull/3364)).
 - **[infinispan/infinispan](https://github.com/infinispan/infinispan)** — [#18866](https://github.com/infinispan/infinispan/pull/18866):
   `vectorDim`, `vectorNorm` and `vectorDot` functions for the Ickle query language,
   with fuzz testing.
@@ -88,8 +95,16 @@ via a maintainer integration train.
 
 - **[SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit)** — [#1304](https://github.com/SVG-Edit/svgedit/pull/1304):
   preserve form and inline HTML elements in `foreignObject` when opening a drawing.
+- **[lucid-softworks/lumen](https://github.com/lucid-softworks/lumen)** — three merged
+  Node-compatibility fixes: `ServerResponse` informational/trailer methods
+  ([#1421](https://github.com/lucid-softworks/lumen/pull/1421)), constructors
+  callable without `new` ([#1426](https://github.com/lucid-softworks/lumen/pull/1426)),
+  and `Writable` end-state properties with write-after-end errors
+  ([#1432](https://github.com/lucid-softworks/lumen/pull/1432)).
 - **[redhat-et/ripwire](https://github.com/redhat-et/ripwire)** — [#1114](https://github.com/redhat-et/ripwire/pull/1114):
-  reclaim a killed run's extracted tree once its owner is provably gone.
+  reclaim a killed run's extracted tree once its owner is provably gone; and
+  [#1115](https://github.com/redhat-et/ripwire/pull/1115): gate the near-miss
+  candidate walk on up to 8 workers, byte-identical output.
 
 Landed via a maintainer integration train (authorship retained, not a direct
 merge of my PR):
