@@ -18,13 +18,13 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**35 direct merges across 9 upstream repositories** so far, plus one landed
+**42 direct merges across 9 upstream repositories** so far, plus one landed
 via a maintainer integration train.
 
 | Repository | Merged PRs |
 |---|---:|
-| [google/vrooom](https://github.com/google/vrooom) | 19 |
-| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 9 |
+| [google/vrooom](https://github.com/google/vrooom) | 23 |
+| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 12 |
 | [infinispan/infinispan](https://github.com/infinispan/infinispan) | 1 |
 | [containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections) | 1 |
 | [mozilla/sccache](https://github.com/mozilla/sccache) | 1 |
@@ -32,9 +32,9 @@ via a maintainer integration train.
 | [prometheus/graphite_exporter](https://github.com/prometheus/graphite_exporter) | 1 |
 | [trustyai-explainability/llama-stack-provider-trustyai-garak](https://github.com/trustyai-explainability/llama-stack-provider-trustyai-garak) | 1 |
 | [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit) | 1 |
-| **Total** | **35** |
+| **Total** | **42** |
 
-- **[google/vrooom](https://github.com/google/vrooom)** — **19 merged PRs** in
+- **[google/vrooom](https://github.com/google/vrooom)** — **23 merged PRs** in
   the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust; not an officially supported Google product), spanning SIMD raster/texture
   paths, robustness2, dynamic state and descriptor handling, pipeline-cache
   correctness, primitive-restart statistics, `VK_KHR_shader_untyped_pointers`
@@ -42,9 +42,15 @@ via a maintainer integration train.
   ([#65](https://github.com/google/vrooom/pull/65)), format-feature coherence
   ([#73](https://github.com/google/vrooom/pull/73)), helper-write classification
   through loaded pointers ([#81](https://github.com/google/vrooom/pull/81)),
-  and dynamic `colorWriteMask`
-  ([#82](https://github.com/google/vrooom/pull/82)).
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — nine merged fixes:
+  dynamic `colorWriteMask`
+  ([#82](https://github.com/google/vrooom/pull/82)), clipped-polygon
+  LINE/POINT edges ([#64](https://github.com/google/vrooom/pull/64)),
+  external-format feature coherence
+  ([#71](https://github.com/google/vrooom/pull/71)), quad-swizzle texture
+  fast paths ([#72](https://github.com/google/vrooom/pull/72)), and signed
+  8/16-bit GLSL integer ops
+  ([#84](https://github.com/google/vrooom/pull/84)).
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — twelve merged fixes and features:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
   DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)),
@@ -52,8 +58,12 @@ via a maintainer integration train.
   Llama 4 chunked-attention marker not used as a flash-attention window ([#3312](https://github.com/ikawrakow/ik_llama.cpp/pull/3312)),
   Jinja float formatting with all digits ([#3321](https://github.com/ikawrakow/ik_llama.cpp/pull/3321)),
   phi-4/Yandex chat templates ([#3328](https://github.com/ikawrakow/ik_llama.cpp/pull/3328)),
-  and prompt-logging verbosity controls ([#3337](https://github.com/ikawrakow/ik_llama.cpp/pull/3337),
-  [#3339](https://github.com/ikawrakow/ik_llama.cpp/pull/3339)).
+  prompt-logging verbosity controls ([#3337](https://github.com/ikawrakow/ik_llama.cpp/pull/3337),
+  [#3339](https://github.com/ikawrakow/ik_llama.cpp/pull/3339)), a bounded
+  speculative suffix tree ([#3362](https://github.com/ikawrakow/ik_llama.cpp/pull/3362)),
+  grammar-parse failure returning `nullptr` instead of unconstrained sampling
+  ([#3365](https://github.com/ikawrakow/ik_llama.cpp/pull/3365)), and a
+  `/metrics.json` endpoint ([#3367](https://github.com/ikawrakow/ik_llama.cpp/pull/3367)).
 - **[infinispan/infinispan](https://github.com/infinispan/infinispan)** — [#18866](https://github.com/infinispan/infinispan/pull/18866):
   `vectorDim`, `vectorNorm` and `vectorDot` functions for the Ickle query language,
   with fuzz testing.
