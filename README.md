@@ -18,13 +18,13 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**55 direct merges across 11 upstream repositories** so far, plus one landed
+**60 direct merges across 12 upstream repositories** so far, plus one landed
 via a maintainer integration train.
 
 | Repository | Merged PRs |
 |---|---:|
-| [google/vrooom](https://github.com/google/vrooom) | 30 |
-| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 13 |
+| [google/vrooom](https://github.com/google/vrooom) | 33 |
+| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 14 |
 | [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 3 |
 | [infinispan/infinispan](https://github.com/infinispan/infinispan) | 1 |
 | [containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections) | 1 |
@@ -34,9 +34,10 @@ via a maintainer integration train.
 | [trustyai-explainability/llama-stack-provider-trustyai-garak](https://github.com/trustyai-explainability/llama-stack-provider-trustyai-garak) | 1 |
 | [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit) | 1 |
 | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 2 |
-| **Total** | **55** |
+| [openemr/openemr](https://github.com/openemr/openemr) | 1 |
+| **Total** | **60** |
 
-- **[google/vrooom](https://github.com/google/vrooom)** — **30 merged PRs** in
+- **[google/vrooom](https://github.com/google/vrooom)** — **33 merged PRs** in
   the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust; not an officially supported Google product), spanning SIMD raster/texture
   paths, robustness2, dynamic state and descriptor handling, pipeline-cache
   correctness, primitive-restart statistics, `VK_KHR_shader_untyped_pointers`
@@ -61,7 +62,7 @@ via a maintainer integration train.
   and feature-wiring checklist ([#88](https://github.com/google/vrooom/pull/88)),
   `VK_KHR_shader_clock` ([#89](https://github.com/google/vrooom/pull/89)), and
   `VK_EXT_color_write_enable` ([#92](https://github.com/google/vrooom/pull/92)).
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — thirteen merged fixes and features:
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — fourteen merged fixes and features:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
   DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)),
@@ -75,8 +76,10 @@ via a maintainer integration train.
   grammar-parse failure returning `nullptr` instead of unconstrained sampling
   ([#3365](https://github.com/ikawrakow/ik_llama.cpp/pull/3365)), and a
   `/metrics.json` endpoint ([#3367](https://github.com/ikawrakow/ik_llama.cpp/pull/3367)),
-  and JSON-schema integer bounds in grammar conversion
-  ([#3364](https://github.com/ikawrakow/ik_llama.cpp/pull/3364)).
+  JSON-schema integer bounds in grammar conversion
+  ([#3364](https://github.com/ikawrakow/ik_llama.cpp/pull/3364)),
+  and regex shorthand escapes in JSON-schema `pattern`
+  ([#3368](https://github.com/ikawrakow/ik_llama.cpp/pull/3368)).
 - **[infinispan/infinispan](https://github.com/infinispan/infinispan)** — [#18866](https://github.com/infinispan/infinispan/pull/18866):
   `vectorDim`, `vectorNorm` and `vectorDot` functions for the Ickle query language,
   with fuzz testing.
@@ -101,6 +104,8 @@ via a maintainer integration train.
   callable without `new` ([#1426](https://github.com/lucid-softworks/lumen/pull/1426)),
   and `Writable` end-state properties with write-after-end errors
   ([#1432](https://github.com/lucid-softworks/lumen/pull/1432)).
+- **[openemr/openemr](https://github.com/openemr/openemr)** — [#16630](https://github.com/openemr/openemr/pull/16630):
+  show GAD-7 answers in the encounter summary.
 - **[redhat-et/ripwire](https://github.com/redhat-et/ripwire)** — [#1114](https://github.com/redhat-et/ripwire/pull/1114):
   reclaim a killed run's extracted tree once its owner is provably gone; and
   [#1115](https://github.com/redhat-et/ripwire/pull/1115): gate the near-miss
