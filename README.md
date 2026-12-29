@@ -18,14 +18,14 @@ way to rerun it.
 ## Merged upstream
 
 Tested patches to projects I run, reviewed and merged by their maintainers —
-**60 direct merges across 12 upstream repositories** so far, plus one landed
+**63 direct merges across 12 upstream repositories** so far, plus one landed
 via a maintainer integration train.
 
 | Repository | Merged PRs |
 |---|---:|
 | [google/vrooom](https://github.com/google/vrooom) | 33 |
-| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 14 |
-| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 3 |
+| [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | 15 |
+| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 4 |
 | [infinispan/infinispan](https://github.com/infinispan/infinispan) | 1 |
 | [containers/ansible-podman-collections](https://github.com/containers/ansible-podman-collections) | 1 |
 | [mozilla/sccache](https://github.com/mozilla/sccache) | 1 |
@@ -35,7 +35,7 @@ via a maintainer integration train.
 | [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit) | 1 |
 | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 2 |
 | [openemr/openemr](https://github.com/openemr/openemr) | 1 |
-| **Total** | **60** |
+| **Total** | **63** |
 
 - **[google/vrooom](https://github.com/google/vrooom)** — **33 merged PRs** in
   the experimental google/vrooom CPU-only Vulkan 1.4 driver (Rust; not an officially supported Google product), spanning SIMD raster/texture
@@ -62,7 +62,7 @@ via a maintainer integration train.
   and feature-wiring checklist ([#88](https://github.com/google/vrooom/pull/88)),
   `VK_KHR_shader_clock` ([#89](https://github.com/google/vrooom/pull/89)), and
   `VK_EXT_color_write_enable` ([#92](https://github.com/google/vrooom/pull/92)).
-- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — fourteen merged fixes and features:
+- **[ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)** — fifteen merged fixes and features:
   Granite `residual_scale` placement ([#3227](https://github.com/ikawrakow/ik_llama.cpp/pull/3227)),
   Qwen4 fused indexer top-k gating on flash attention ([#3245](https://github.com/ikawrakow/ik_llama.cpp/pull/3245)),
   DeepSeek4 sliding-window key visibility after raw-K padding ([#3252](https://github.com/ikawrakow/ik_llama.cpp/pull/3252)),
@@ -98,7 +98,7 @@ via a maintainer integration train.
 
 - **[SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit)** — [#1304](https://github.com/SVG-Edit/svgedit/pull/1304):
   preserve form and inline HTML elements in `foreignObject` when opening a drawing.
-- **[lucid-softworks/lumen](https://github.com/lucid-softworks/lumen)** — three merged
+- **[lucid-softworks/lumen](https://github.com/lucid-softworks/lumen)** — four merged
   Node-compatibility fixes: `ServerResponse` informational/trailer methods
   ([#1421](https://github.com/lucid-softworks/lumen/pull/1421)), constructors
   callable without `new` ([#1426](https://github.com/lucid-softworks/lumen/pull/1426)),
